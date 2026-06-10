@@ -1,0 +1,21 @@
+You need to fix the PowerShell execution policy. Run this command first:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+Then try the create-react-app command again:
+
+```powershell
+npx create-react-app my-react-app
+```
+
+Alternatively, you can bypass the policy for just this command:
+
+```powershell
+powershell -ExecutionPolicy Bypass -Command "npx create-react-app my-react-app"
+```
+
+Or use Command Prompt (cmd.exe) instead, which doesn't have this restriction.
+
+Which option would you prefer?
