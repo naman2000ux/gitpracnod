@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gitpracnod/static/css/main.e6c13ad2.css",
+    "main.js": "/gitpracnod/static/js/main.5e44f939.js",
+    "static/js/453.76d4fb54.chunk.js": "/gitpracnod/static/js/453.76d4fb54.chunk.js",
+    "index.html": "/gitpracnod/index.html",
+    "main.e6c13ad2.css.map": "/gitpracnod/static/css/main.e6c13ad2.css.map",
+    "main.5e44f939.js.map": "/gitpracnod/static/js/main.5e44f939.js.map",
+    "453.76d4fb54.chunk.js.map": "/gitpracnod/static/js/453.76d4fb54.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.5e44f939.js"
+  ]
+}
